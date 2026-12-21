@@ -2,6 +2,25 @@
 baseURL: "https://tomasalmeida.pro/"
 title: "Tomás Dias Almeida notes"
 locale: "en-us"
+defaultContentLanguage: en
+defaultContentLanguageInSubdir: false
+languages:
+  en:
+    languageName: English
+    weight: 1
+  pt-br:
+    languageName: Português BR
+    weight: 2
+  es:
+    languageName: Español
+    weight: 3
+module:
+  mounts:
+    - source: content
+      target: content
+      sites:
+        matrix:
+          languages: ["**"] # English content is published in every language
 theme: "hugo-PaperMod"
 markup:
   goldmark:
@@ -75,8 +94,6 @@ params:
   socialIcons:
     - name: linkedin
       url: "https://www.linkedin.com/in/tomasdiasalmeida/"
-    - name: twitter
-      url: "https://twitter.com/tomasalmeida"
     - name: github
       url: "https://github.com/tomasalmeida"
     - name: rss
