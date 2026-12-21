@@ -1,5 +1,5 @@
 ---
-title: "O problema, o cliente e a dor"
+title: "O problema, o cliente e a necessidade"
 date: 2026-12-20T12:00:00+01:00
 draft: false
 tags: ["engineering", "product-thinking", "ai"]
@@ -13,9 +13,11 @@ Muitas das conversas que tenho sobre Kafka começam por uma solução. Alguém p
 
 Parece uma tentativa de desviar do assunto, de ganhar tempo, e às vezes é, mas no fundo não. Eu realmente acho que é a coisa mais útil que posso fazer. Dar os comandos ou as explicações é fácil; entender o problema real é muito mais difícil.
 
+Nota: no texto original, uso o termo _pain_ (que se traduz como dor) que aqui fica sem sentido... Acho que não consegui trazer o mesmo contexto em todos os lados.
+
 ## O problema e o que eu proponho
 
-**O problema.** Código está barato hoje em dia. Com um assistente de IA, consigo ter uma implementação funcionando em minutos, então parar para pensar antes parece desperdício. É mais fácil pedir código e ver o que acontece. O resultado é que pulamos a parte difícil: entender o problema. Construímos rápido, mas podemos construir a coisa errada, para uma pessoa com quem nunca conversamos. O custo não desapareceu. Ele se mudou de escrever o código para revisá-lo, executá-lo e consertar uma solução de que ninguém precisava.
+**O problema.** fazer código é barato hoje em dia. Com um assistente de IA, consigo ter uma implementação funcionando em minutos, então parar para pensar antes parece desperdício. É mais fácil deixar a IA fazer o código e ver o que acontece. O resultado é que pulamos a parte difícil: entender o problema. Construímos rápido, mas podemos construir a coisa errada, para uma pessoa com quem nunca conversamos. O custo não desapareceu. Ele se mudou de escrever o código para revisá-lo, executá-lo e consertar uma solução de que ninguém precisava.
 
 > Quando um assistente não sabe o que queremos, ele chuta, e o chute parece muito seguro de si.
 
@@ -23,9 +25,9 @@ Parece uma tentativa de desviar do assunto, de ganhar tempo, e às vezes é, mas
 
 Antes de falar de soluções, respondemos a três perguntas, nesta ordem:
 
-1. Qual é a dor, e por que ela dói? Isso é sobre o problema, não sobre como resolvê-lo.
-2. Quem tem essa dor? Esse é o nosso cliente, uma pessoa real com quem podemos conversar.
-3. O que deixaria essa pessoa feliz? Como ela saberia que a dor acabou?
+1. Qual é a necessidade, e por que ela importa? Isso é sobre o problema, não sobre como resolvê-lo.
+2. Quem tem essa necessidade? Esse é o nosso cliente, uma pessoa real com quem podemos conversar.
+3. O que deixaria essa pessoa feliz? Como ela saberia que a necessidade foi resolvida?
 
 Só depois disso procuramos uma solução. Então, falhe rápido: teste suas dúvidas com o experimento mais barato que você encontrar e decida, antes de começar, qual resultado faria você parar. Código barato torna isso fácil, e isso é bom. Mas um experimento rápido só ajuda se soubermos para qual problema ele serve.
 
@@ -35,13 +37,13 @@ Eu estava projetando uma ferramenta interna, e o design não funcionava. Tentei 
 
 Sem isso, toda decisão era um chute. Os dados deveriam ser detalhados ou resumidos? Eu deveria calcular no backend ou no frontend? Quais campos importam? Um usuário real consegue responder a essas perguntas. Um usuário imaginário, não. Eu estava melhorando uma solução para um problema que eu não tinha escrito.
 
-A correção não foi um design melhor. Eu precisei encontrar as pessoas que iam usar os dados e perguntar do que elas precisavam. Depois disso, a maioria das dúvidas de design ficou fácil de responder. Eu só não conhecia a dor real.
+A correção não foi um design melhor. Eu precisei encontrar as pessoas que iam usar os dados e perguntar do que elas precisavam. Depois disso, a maioria das dúvidas de design ficou fácil de responder. Eu só não sabia o que elas realmente precisavam.
 
-### Entenda a dor, não a solução
+### Entenda o problema, não a solução
 
-"Reduzir a pegada do Kafka" é um pedido de solução. Em [Reduzir a pegada do Kafka](/pt-br/posts/2026/09/reducing-kafka-footprint/) eu escrevi que essa pergunta surge quando um cluster está crescendo, quando uma equipe de plataforma revisa a capacidade ou quando uma arquitetura precisa ser mais eficiente. São dores diferentes. Cada uma precisa de uma resposta diferente, e nenhuma delas é sobre o Kafka em si.
+"Reduzir a pegada do Kafka" é um pedido de solução. Em [Reduzir a pegada do Kafka](/pt-br/posts/2026/09/reducing-kafka-footprint/) eu escrevi que essa pergunta surge quando um cluster está crescendo, quando uma equipe de plataforma revisa a capacidade ou quando uma arquitetura precisa ser mais eficiente. São problemas diferentes. Cada uma precisa de uma resposta diferente, e nenhuma delas é sobre o Kafka em si.
 
-Então eu tento entender primeiro a dor. O que não está funcionando hoje? Por que isso importa? Quanto custa: dinheiro, tempo, risco ou a paciência de alguém? Se eu não consigo explicar por que dói, não estou pronto para falar de soluções. O mesmo vale para um pedido como "adicionar mais partições" ou "manter os dados por um ano".
+Então eu tento entender primeiro o que está por trás do pedido. O que não está funcionando hoje? Por que isso importa? Quanto custa: dinheiro, tempo, risco ou a paciência de alguém? Se eu não consigo explicar por que isso é um problema, não estou pronto para falar de soluções. O mesmo vale para um pedido como "adicionar mais partições" ou "manter os dados por um ano".
 
 ## Quem é o seu cliente?
 
@@ -55,11 +57,11 @@ Quando você dá nome ao cliente, duas coisas ficam mais fáceis. Você pode per
 
 ## O que deixaria o cliente feliz?
 
-A última parte é a que mais esquecemos. Quando sabemos qual é a dor e quem a tem, perguntamos como a pessoa saberia que ela foi resolvida. O que ela veria ou sentiria? O que ela deixaria de fazer?
+A última parte é a que mais esquecemos. Quando sabemos o que precisa ser resolvido e para quem, perguntamos como a pessoa saberia que isso foi resolvido. O que ela veria ou sentiria? O que ela deixaria de fazer?
 
 Na minha ferramenta interna, a resposta veio das pessoas que usavam os dados, não de mim. Para um cluster Kafka que está crescendo, a resposta pode ser uma conta menor, mais capacidade livre ou menos alertas. São resultados diferentes, e uma boa solução para um pode ser inútil para outro. Quando conseguimos descrever "feliz" antes de começar, também conseguimos ver depois se chegamos lá. Escrevemos isso em poucas frases, nas palavras do cliente, não nas nossas.
 
-"Feliz" não significa perfeito. O cliente não precisa da solução completa no primeiro dia. Se reduzimos a dor um pouco, isso já é uma vitória, e é melhor do que uma resposta perfeita que chega tarde. Então perguntamos de novo: está melhor agora? O que ainda dói?
+"Feliz" não significa perfeito. O cliente não precisa da solução completa no primeiro dia. Se melhoramos a situação um pouco, isso já é uma vitória, e é melhor do que uma resposta perfeita que chega tarde. Então perguntamos de novo: está melhor agora? O que ainda falta resolver?
 
 > <a href="https://goalsandprogress.com/progress-over-perfection-practices/" target="_blank" rel="noopener noreferrer">Progresso acima da perfeição</a> também nos mantém honestos, porque cada pequeno passo dá ao cliente a chance de nos dizer se estamos indo na direção certa.
 
@@ -87,8 +89,8 @@ Não sei dizer quanta definição é suficiente antes de começar. Algumas frase
 ### O que lembrar
 
 * Código está barato hoje, então a parte difícil é entender o problema, não escrever a solução.
-* Comece pela dor: o que dói e por que importa. Não comece pela solução.
+* Comece pelo problema: o que precisa ser resolvido e por que importa. Não comece pela solução.
 * Encontre o cliente, uma pessoa real a quem você possa perguntar.
-* Descreva o que "feliz" significa para ele, nas palavras dele. Reduzir a dor um pouco já é uma vitória, e progresso é melhor que perfeição.
+* Descreva o que "feliz" significa para ele, nas palavras dele. Melhorar a situação um pouco já é uma vitória, e progresso é melhor que perfeição.
 * Falhe rápido, mas só quando você souber o que está testando. Decida antes de começar qual resultado faria você parar.
 * Escrever código cedo não tem problema se for um experimento com uma única pergunta e você estiver pronto para apagá-lo.
