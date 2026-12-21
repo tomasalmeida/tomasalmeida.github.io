@@ -13,7 +13,7 @@ Personal technical blog built with Hugo and the PaperMod theme, deployed to GitH
 
 ## Architecture
 
-- `config.yaml` is the single site config: theme, menu (Search, Archive, About), `outputs.home` including `JSON` (required by the search page), and `params` for PaperMod. `languages` lists en/pt/es. The `module.mounts` entry for `content` uses `sites.matrix.languages: ["**"]` so English content is published in every language as fallback; a translation (e.g. `about.pt.md`) overrides it for that language.
+- `config.yaml` is the single site config: theme, menu (Search, Archive, About), `outputs.home` including `JSON` (required by the search page), and `params` for PaperMod. `languages` lists en, pt-br and es (each with its own title, `params` and `menu`). The `module.mounts` entry for `content` uses `sites.matrix.languages: ["**"]` so English content is published in every language as fallback; a translation (e.g. `about.pt-br.md`, `about.es.md`) overrides it for that language. Translated pages must prefix internal absolute links with `/pt-br/` or `/es/`. UI strings and the footer disclaimer live in `i18n/<lang>.yaml`.
 - `content/` holds top-level pages (`about.md`, `archive.md`, `books.md`, `presentations.md`, `search.md`) and posts at `content/posts/<year>/<month>/<slug>.md`. `archive.md` and `search.md` rely on PaperMod layouts via `layout:` front matter; keep `layout: "search"` on the search page.
 - Site customization lives in root files that override or extend the theme. Check them before touching `themes/`:
   - `layouts/partials/extend_footer.html` (footer disclaimer, styled by `assets/css/extended/footer-disclaimer.css`)
