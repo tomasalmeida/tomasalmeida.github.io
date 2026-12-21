@@ -15,6 +15,8 @@ Muchas de las conversaciones que tengo sobre Kafka empiezan por una solución. A
 
 Suena a intento de esquivar el tema, a ganar tiempo, y a veces lo es, pero en el fondo no. De verdad creo que es lo más útil que puedo hacer. Dar los comandos o las explicaciones es fácil; entender el problema real es mucho más difícil.
 
+![Del caos al éxito: un desarrollador con la cabeza enredada habla con la cliente, le enseña un prototipo, itera y entrega un resultado que la hace feliz](/posts/2026/12/think-before-the-code/think-before-the-code.jpg)
+
 ## El problema y lo que propongo
 
 **El problema.** El código es barato ahora. Con un asistente de IA puedo tener una implementación funcionando en minutos, así que parar a pensar antes parece una pérdida de tiempo. Es más fácil pedir código y ver qué pasa. El resultado es que nos saltamos la parte difícil: entender el problema. Construimos rápido, pero quizá construimos lo que no toca, para una persona con la que nunca hemos hablado. El coste no desapareció. Se movió de escribir el código a revisarlo, ejecutarlo y arreglar una solución que nadie necesitaba.

@@ -15,6 +15,8 @@ Parece uma tentativa de desviar do assunto, de ganhar tempo, e às vezes é, mas
 
 Nota: no texto original, uso o termo _pain_ (que se traduz como dor) que aqui fica sem sentido... Acho que não consegui trazer o mesmo contexto em todos os lados.
 
+![Do caos ao sucesso: um desenvolvedor com a cabeça emaranhada conversa com a cliente, mostra um protótipo, itera e entrega um resultado que a deixa feliz](/posts/2026/12/think-before-the-code/think-before-the-code.jpg)
+
 ## O problema e o que eu proponho
 
 **O problema.** fazer código é barato hoje em dia. Com um assistente de IA, consigo ter uma implementação funcionando em minutos, então parar para pensar antes parece desperdício. É mais fácil deixar a IA fazer o código e ver o que acontece. O resultado é que pulamos a parte difícil: entender o problema. Construímos rápido, mas podemos construir a coisa errada, para uma pessoa com quem nunca conversamos. O custo não desapareceu. Ele se mudou de escrever o código para revisá-lo, executá-lo e consertar uma solução de que ninguém precisava.

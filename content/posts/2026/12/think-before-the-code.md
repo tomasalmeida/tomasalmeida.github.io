@@ -13,6 +13,8 @@ Many conversations I have about Kafka start with a solution. Someone asks how to
 
 It sounds like a tentative of deviation, time gathering, and sometimes it is, but not really. I really think it is the most useful thing I can do. Giving the commands or the explanations are easy, understanding the real problem is a way harder.
 
+![From chaos to success: a developer with a tangled head talks to the customer, shows a prototype, iterates and delivers a happy result](think-before-the-code.jpg)
+
 ## The problem and what I propose
 
 **The problem.** Code is cheap now. With an AI assistant, I can get a working implementation in minutes, so it feels wasteful to stop and think first. It is easier to ask for code and see what happens. The result is that we skip the hard part: understanding the problem. We build fast, but we may build the wrong thing, for a person we never talked to. The cost did not disappear. It moved from writing the code to reviewing it, running it, and fixing a solution nobody needed. 
