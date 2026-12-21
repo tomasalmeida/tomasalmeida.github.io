@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artículo fue traducido con IA y no ha sido revisado._
+
 Dudé si escribir este post porque AWS evoluciona muy rápido y seguramente quedará obsoleto enseguida. Por eso añado la documentación de AWS: tómate tu tiempo para consultar la documentación oficial y confirmar lo que cuento (y, si puedes, escríbeme un mensaje para que lo actualice si hace falta).
 
 ## SQS

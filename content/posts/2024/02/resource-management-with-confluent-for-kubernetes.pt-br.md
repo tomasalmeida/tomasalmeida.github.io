@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 
 ## Artigo no blog da Confluent
 

@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 Em 2019, dei uma palestra no [Netcentric](https://www.netcentric.biz/) Summit sobre a migração para o Junit5 e suas vantagens. Você pode conferir o conteúdo aqui:
 - Vídeo: [Netcentric | JUnit 5, mockito 2 and AEM Mocks, is it true for you?](https://www.youtube.com/watch?v=XJiZbnbu6uc)
 - Post no blog: [JUnit 5: leveraging new features for testing](https://www.netcentric.biz/insights/2020/07/junit5-new-features.html) 

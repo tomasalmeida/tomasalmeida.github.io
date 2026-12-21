@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artículo fue traducido con IA y no ha sido revisado._
+
 Muchas de las conversaciones que tengo sobre Kafka empiezan por una solución. Alguien pregunta cómo aumentar el número de particiones, o si un topic puede conservar sus registros durante un año, o cuántos brokers añadir. Normalmente, mi respuesta a estas preguntas es otra pregunta: ¿qué quieres conseguir y quién está esperando por ello?
 
 Suena a intento de esquivar el tema, a ganar tiempo, y a veces lo es, pero en el fondo no. De verdad creo que es lo más útil que puedo hacer. Dar los comandos o las explicaciones es fácil; entender el problema real es mucho más difícil.

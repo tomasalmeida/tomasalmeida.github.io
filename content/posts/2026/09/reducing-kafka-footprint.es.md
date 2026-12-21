@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artículo fue traducido con IA y no ha sido revisado._
+
 ## Una discusión habitual
 
 Como [Customer Success Technical Architect](/es/about/), me preguntan a menudo cómo gestionar los recursos de Kafka. La pregunta suele aparecer cuando un clúster está creciendo, cuando un equipo de plataforma está revisando la capacidad o cuando una arquitectura necesita ser más eficiente: ¿cómo podemos reducir la huella de Kafka sin debilitar las garantías que necesitan nuestras aplicaciones?

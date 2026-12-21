@@ -8,6 +8,8 @@ ShowToc: true
 TocOpen: false
 weight: 2
 ---
+
+_Este artigo foi traduzido por IA e não foi revisado._
 # Como eu criei este blog
 
 Assim como muitos blogs do github nascem e morrem, meu primeiro post é sobre como criei este blog usando o hugo como gerador de páginas estáticas, o travis-ci como CI/CD e o github pages como hospedagem da página.

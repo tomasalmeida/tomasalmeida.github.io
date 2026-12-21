@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 Desde a versão 3.4.0, o Mockito nos permite [mockar métodos estáticos](https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#48), então você não precisa adicionar o powermock como dependência para a maioria das suas necessidades.
 
 Não vou discutir por que devemos evitar métodos estáticos ou classes helper com métodos estáticos, porque vários artigos já fazem isso muito bem ([1](https://dzone.com/articles/why-static-bad-and-how-avoid), [2](https://blog.christianposta.com/testing/java-static-methods-can-be-a-code-smell/), [3](https://www.vojtechruzicka.com/avoid-utility-classes/), etc..). No mundo real do desenvolvimento, precisamos lidar com métodos estáticos, e o mockito nos ajuda a criar testes unitários quando esses métodos estáticos estão envolvidos.

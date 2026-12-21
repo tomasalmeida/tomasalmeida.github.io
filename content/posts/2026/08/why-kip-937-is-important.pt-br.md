@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 Os registros do Kafka têm timestamps e, na maior parte do tempo, mal pensamos neles. Isso muda rápido quando um producer envia um timestamp em nanossegundos em vez de milissegundos. De repente, um registro pode parecer vindo de centenas de anos no futuro. O Kafka pode aceitá-lo, e o erro original pode ficar escondido até afetar a retenção, os segmentos do log ou os consumers downstream.
 
 O [KIP-937](https://cwiki.apache.org/confluence/spaces/KAFKA/pages/255071414/KIP-937+Improve+Message+Timestamp+Validation) ataca esse problema diretamente. Ele separa os timestamps do passado dos timestamps do futuro, para que os operadores possam permitir dados históricos legítimos sem aceitar também datas claramente implausíveis.

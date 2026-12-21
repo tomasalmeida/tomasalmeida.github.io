@@ -9,6 +9,8 @@ TocOpen: false
 weight: 2
 ---
 
+_Este artículo fue traducido con IA y no ha sido revisado._
+
 A veces necesitamos contactar con servidores remotos y enviarles datos. Es difícil probar toda la funcionalidad si el servidor remoto no ofrece un entorno sandbox.
 
 Una forma fácil de hacerlo es crear un servidor http mock y, para mí, la manera más sencilla de hacerlo es con node.js

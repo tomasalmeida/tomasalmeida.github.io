@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 Assistentes de programação com IA conseguem gerar uma implementação funcional em poucos segundos. Também conseguem gerar uma suíte de testes que passa no mesmo tempo. Essa velocidade é útil, mas uma execução verde não nos diz se os testes pegariam um defeito real.
 
 O mutation testing nos dá uma maneira prática de verificar essa questão. Uma ferramenta de mutação faz pequenas alterações no código de produção, executa a suíte de testes e informa quais dessas alterações os testes detectaram. Os programas alterados são chamados de mutantes. Uma suíte de testes que falha quando um mutante está presente matou esse mutante. Um mutante sobrevivente mostra um comportamento que os testes não distinguiram.

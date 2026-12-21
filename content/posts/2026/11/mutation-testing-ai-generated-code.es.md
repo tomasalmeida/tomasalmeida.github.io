@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artículo fue traducido con IA y no ha sido revisado._
+
 Los asistentes de programación con IA pueden generar una implementación que funciona en pocos segundos. También pueden generar una suite de tests que pasa en el mismo tiempo. Esa velocidad es útil, pero una ejecución en verde no nos dice si los tests detectarían un defecto real.
 
 El mutation testing nos da una forma práctica de responder a esa pregunta. Una herramienta de mutación hace pequeños cambios en el código de producción, ejecuta la suite de tests e informa de cuáles de esos cambios han detectado los tests. Los programas modificados se llaman mutantes. Si una suite de tests falla cuando hay un mutante presente, ha matado a ese mutante. Un mutante superviviente muestra un comportamiento que los tests no distinguieron.

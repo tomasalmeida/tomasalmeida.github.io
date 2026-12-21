@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 ## PyconEs 2024 em Vigo
 
 A PyConES é a conferência anual de Python na Espanha e é organizada pela associação Python España. A comunidade de Python em Vigo é bem ativa e por isso foi convidada para sediar a PyConES 2024. Aliás, a Python Vigo foi um dos pilares para a criação da VigoTech Alliance, a meta-comunidade das comunidades de tecnologia de Vigo.

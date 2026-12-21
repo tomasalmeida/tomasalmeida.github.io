@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 Uma pergunta comum ao projetar um cluster Kafka é: quantas partições um broker consegue suportar? Não existe uma resposta única que sirva para todos os clusters. Os topics do Kafka usam partições para que producers e consumers possam trabalhar em paralelo. Mas cada partição também gera trabalho e estado nos brokers que a hospedam. O limite prático depende dos recursos do broker, do fator de replicação, da versão do Kafka e das necessidades operacionais. Trate a quantidade de partições como um limite de capacidade operacional, e não apenas como uma decisão de design lógico.
 
 ## Uma partição é estado do broker

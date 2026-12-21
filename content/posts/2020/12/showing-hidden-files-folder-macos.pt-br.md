@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 Uma coisa de que sinto falta no Windows é o Windows Explorer (sim, eu gosto dele). O Finder não é tão bom quanto o Windows Explorer...
 
 ## Solução permanente
