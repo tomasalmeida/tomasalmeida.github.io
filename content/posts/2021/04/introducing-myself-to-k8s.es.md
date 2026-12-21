@@ -9,6 +9,8 @@ TocOpen: false
 weight: 2
 ---
 
+_Este artículo fue traducido con IA y no ha sido revisado._
+
 Estoy empezando mi camino con kubernetes (k8s) y quiero compartir los tutoriales y posts de blog que voy leyendo. Así también yo podré encontrarlos fácilmente 😬.
 
 ## Conceptos básicos de Kubernetes:

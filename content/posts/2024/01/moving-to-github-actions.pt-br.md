@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 ## Por quê
 
 O Travis CI está impedindo que este blog seja gerado, por quê? Não sei; eu tenho créditos, mas não consigo usá-los, então fui forçado a riscar uma tarefa da minha lista e migrar para o GitHub Actions.

@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 ## Uma discussão comum
 
 Como [Customer Success Technical Architect](/pt-br/about/), costumam me perguntar como gerenciar os recursos do Kafka. A pergunta normalmente surge quando um cluster está crescendo, quando uma equipe de plataforma está revisando a capacidade ou quando uma arquitetura precisa ficar mais eficiente: como podemos reduzir a pegada do Kafka sem enfraquecer as garantias de que nossas aplicações precisam?

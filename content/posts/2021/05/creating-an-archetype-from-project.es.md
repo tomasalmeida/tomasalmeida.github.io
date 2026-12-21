@@ -9,6 +9,8 @@ TocOpen: false
 weight: 2
 ---
 
+_Este artículo fue traducido con IA y no ha sido revisado._
+
 Si estás creando una nube de microservicios o trabajas en un entorno en el que tienes que generar varios proyectos o módulos maven, resulta muy útil crear archetypes para gestionar la creación de estos nuevos módulos/proyectos.
 
 ## ¿Qué es un archetype?

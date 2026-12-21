@@ -9,6 +9,8 @@ TocOpen: true
 weight: 2
 ---
 
+_Este artículo fue traducido con IA y no ha sido revisado._
+
 Una cosa que echo de menos de Windows es el Explorador de Windows (sí, me gusta). El Finder no es tan bueno como el Explorador de Windows...
 
 ## Solución permanente

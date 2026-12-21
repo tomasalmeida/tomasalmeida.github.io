@@ -9,6 +9,8 @@ TocOpen: false
 weight: 2
 ---
 
+_Este artigo foi traduzido por IA e não foi revisado._
+
 Quando você trabalha com Adobe AEM, normalmente precisa depurar alguma classe do sling ou do OSGi para entender o que está acontecendo "por trás dos panos". O IntelliJ permite baixar o código-fonte e anexá-lo, mas às vezes isso não é possível (você está sem acesso à internet, a sua vpn para o nexus caiu, etc...). 
 
 Este truque permite importar os jars dos bundles no IntelliJ e depurá-los sem baixar os fontes!
