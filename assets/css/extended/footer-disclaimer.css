@@ -8,3 +8,8 @@
     line-height: 1.5;
     text-align: center;
 }
+
+.footer-language-notice {
+    border-top: 0;
+    padding-top: 0;
+}
