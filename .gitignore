@@ -1,3 +1,6 @@
 .idea
 public
 .DS_Store
+
+.agents
+/skills-lock.json
