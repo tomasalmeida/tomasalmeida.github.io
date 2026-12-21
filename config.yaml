@@ -2,6 +2,67 @@
 baseURL: "https://tomasalmeida.pro/"
 title: "Tomás Dias Almeida notes"
 locale: "en-us"
+defaultContentLanguage: en
+defaultContentLanguageInSubdir: false
+languages:
+  en:
+    label: English
+    weight: 1
+  pt-br:
+    label: Português (Brasil)
+    locale: pt-BR
+    weight: 2
+    title: "Notas de Tomás Dias Almeida"
+    params:
+      description: "notas técnicas / artigos de Tomás Dias Almeida."
+      homeInfoParams:
+        Title: "Oi, sou Tomás \U0001F44B"
+        Content: "Sou Customer Success Technical Architect na Confluent e moro em Vigo, na Espanha. Sou fã de tecnologia, viagens e inovação. Também me interesso por desenvolvimento web e programação. Saiba mais sobre mim em [sobre](/pt-br/about/)."
+    menu:
+      main:
+        - identifier: search
+          name: Buscar
+          pageRef: /search
+          weight: 10
+        - identifier: archive
+          name: Arquivo
+          pageRef: /archive
+          weight: 20
+        - identifier: about
+          name: Sobre
+          pageRef: /about
+          weight: 30
+  es:
+    label: Español
+    locale: es-ES
+    weight: 3
+    title: "Notas de Tomás Dias Almeida"
+    params:
+      description: "notas técnicas / artículos de Tomás Dias Almeida."
+      homeInfoParams:
+        Title: "Hola, soy Tomás \U0001F44B"
+        Content: "Soy Customer Success Technical Architect en Confluent y vivo en Vigo, España. Soy un apasionado de la tecnología, los viajes y la innovación. También me interesan el desarrollo web y la programación. Puedes saber más en [sobre mí](/es/about/)."
+    menu:
+      main:
+        - identifier: search
+          name: Buscar
+          pageRef: /search
+          weight: 10
+        - identifier: archive
+          name: Archivo
+          pageRef: /archive
+          weight: 20
+        - identifier: about
+          name: Sobre mí
+          pageRef: /about
+          weight: 30
+module:
+  mounts:
+    - source: content
+      target: content
+      sites:
+        matrix:
+          languages: ["**"] # English content is published in every language
 theme: "hugo-PaperMod"
 markup:
   goldmark:
@@ -75,8 +136,6 @@ params:
   socialIcons:
     - name: linkedin
       url: "https://www.linkedin.com/in/tomasdiasalmeida/"
-    - name: twitter
-      url: "https://twitter.com/tomasalmeida"
     - name: github
       url: "https://github.com/tomasalmeida"
     - name: rss

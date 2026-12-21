@@ -1,0 +1,39 @@
+- id: prev_page
+  translation: "Página anterior"
+
+- id: next_page
+  translation: "Próxima página"
+
+- id: read_time
+  translation:
+    one: "1 minuto"
+    other: "{{ .Count }} minutos"
+
+- id: words
+  translation:
+    one: "palavra"
+    other: "{{ .Count }} palavras"
+
+- id: toc
+  translation: "Conteúdo"
+
+- id: translations
+  translation: "Traduções"
+
+- id: home
+  translation: "Início"
+
+- id: edit_post
+  translation: "Editar"
+
+- id: code_copy
+  translation: "copiar"
+
+- id: code_copied
+  translation: "copiado!"
+
+- id: footer_language_notice
+  translation: "Os posts publicados antes de dezembro de 2026 foram escritos originalmente em inglês, e suas versões em português e espanhol são traduzidas por IA. A partir de dezembro de 2026, os posts são escritos originalmente em português e as demais versões são traduzidas e revisadas."
+
+- id: footer_disclaimer
+  translation: "As opiniões expressas neste site são minhas e não representam as de meus empregadores atuais ou anteriores. Este conteúdo reflete minha perspectiva pessoal e é oferecido apenas para fins informativos. Ele pode estar incompleto, impreciso ou não verificado e não deve ser tratado como aconselhamento profissional nem como posição oficial de qualquer empregador. Todo o conteúdo é oferecido sem garantia. Use seu próprio julgamento antes de agir com base no que é publicado aqui (esse é um bom conselho para a vida também)."
